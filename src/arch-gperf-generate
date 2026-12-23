@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # NOTE: changes to the arch_syscall_table struct in syscalls.h will affect
 #       this script/gperf - BEWARE!
