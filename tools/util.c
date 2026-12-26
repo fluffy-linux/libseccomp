@@ -42,7 +42,7 @@
 #endif /* __ILP32__ */
 #elif __arm__
 #define ARCH_NATIVE		AUDIT_ARCH_ARM
-#elif __aarch64__
+#elif __aarch64__ || defined(__wasm64__)
 #define ARCH_NATIVE		AUDIT_ARCH_AARCH64
 #elif __loongarch_lp64
 #define ARCH_NATIVE		AUDIT_ARCH_LOONGARCH64

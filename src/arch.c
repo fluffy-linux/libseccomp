@@ -63,7 +63,7 @@ const struct arch_def *arch_def_native = &arch_def_x86_64;
 #endif /* __ILP32__ */
 #elif __arm__
 const struct arch_def *arch_def_native = &arch_def_arm;
-#elif __aarch64__
+#elif __aarch64__ || defined(__wasm64__)
 const struct arch_def *arch_def_native = &arch_def_aarch64;
 #elif __loongarch_lp64
 const struct arch_def *arch_def_native = &arch_def_loongarch64;
